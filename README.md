@@ -58,3 +58,11 @@ Log lines include a timestamp and an indent parameter for nested messages.
 - "Denoised file not created": verify `antspyx` is installed and importable; check the error printed on failure.
 - Model loading errors: ensure model filenames and the `models/` folder exist and are readable.
 - Memory / CUDA errors: try CPU mode (no CUDA) or reduce batch/volume size.
+
+Funding
+
+Project PID2023-152127OB-I00 funded by:
+
+<img src="docs/MICIU_Cofinanciado_AEI.jpg" width="500" alt="Ministerio de Ciencia, Innovación y Universidades; Cofinanciado por la Unión Europea; Agencia Estatal de Investigación">
+
+This software is part of the R&D&I project PID2023-152127OB-I00, funded by MICIU/AEI/10.13039/501100011033 and by ERDF, EU. 
