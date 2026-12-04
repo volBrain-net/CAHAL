@@ -63,6 +63,6 @@ Funding
 
 Project PID2023-152127OB-I00 funded by:
 
-<img src="docs/MICIU_Cofinanciado_AEI.jpg" width="500" alt="Ministerio de Ciencia, Innovación y Universidades; Cofinanciado por la Unión Europea; Agencia Estatal de Investigación">
+<img src="MICIU+Cofinanciado+AEI.jpg" width="500" alt="Ministerio de Ciencia, Innovación y Universidades; Cofinanciado por la Unión Europea; Agencia Estatal de Investigación">
 
 This software is part of the R&D&I project PID2023-152127OB-I00, funded by MICIU/AEI/10.13039/501100011033 and by ERDF, EU. 
