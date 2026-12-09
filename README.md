@@ -1,5 +1,7 @@
 # CAHAL Module
 [![Paper](https://img.shields.io/badge/Paper-ScienceDirect-orange?style=for-the-badge&logo=elsevier&logoColor=white)](https://doi.org/10.1016/j.media.2026.104406)
+
+
 cahal.py implements the pipeline to use CAHAL [CLINICALLY APPLICABLE RESOLUTION ENHANCEMENT FOR LOW-RESOLUTION MRI SCANS] from native samples (raw):
 
 1. Denoising using ANTsPy (`antspyx`).
